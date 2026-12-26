@@ -1,0 +1,18 @@
+8 100 4.49 [0.0003341244797 +/- 4.22e-14]
+14 300 2.59 [0.009482280017 +/- 2.65e-13]
+16 300 2.61 [5.975669451e-5 +/- 4.49e-15]
+20 300 2.65 [1.980198320e-9 +/- 2.28e-21]
+30 600 1.60 [3.990216444e-6 +/- 2.65e-16]
+60 1000 1.04 [6.671978925e-11 +/- 1.55e-21]
+four altered numerical claims rejected
+direct Planck integral 8 100 0.00033412447974217604
+direct Planck integral 14 300 0.009482280016735598
+direct Planck integral 16 300 5.975669451448383e-05
+direct Planck integral 20 300 1.9801983199977296e-09
+direct Planck integral 30 600 3.990216443735827e-06
+direct Planck integral 60 1000 6.671978924846037e-11
+48 Bessel envelope checks
+dimensionless control, N and opposite twists 3 -0.016539775925166346 0.01653977592516634
+dimensionless control, N and opposite twists 4 -0.009944173278502659 0.009944173278502657
+dimensionless control, N and opposite twists 5 -0.005573551954423756 0.005573551954423759
+hub, slot, inverse series controls 16 wrong signs rejected 16
